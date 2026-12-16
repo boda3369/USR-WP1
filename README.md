@@ -2,6 +2,12 @@
 
 An unofficial Android app for controlling a USR-WP1 smart socket locally over Wi-Fi. The app discovers the socket and shows its relay state on a single ON/OFF button.
 
+## Install
+
+Download the APK from the [latest GitHub release](https://github.com/boda3369/USR-WP1/releases/latest/download/USR-WP1.apk) and open it on your Android device. If Android asks, allow your browser or file manager to install unknown apps, then confirm the installation. This APK is distributed outside Google Play; install it only if you trust this project.
+
+The direct download requires a published GitHub release containing the asset `USR-WP1.apk`. For release notes or older versions, see [all releases](https://github.com/boda3369/USR-WP1/releases).
+
 ## Features
 
 - Automatically discovers the socket when the app opens.

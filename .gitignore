@@ -2,6 +2,7 @@
 **/build/
 local.properties
 .idea/
+.vs/
 **/bin/
 **/obj/
 *.jks
