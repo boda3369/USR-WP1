@@ -32,7 +32,7 @@ On macOS or Linux:
 ./gradlew testDebugUnitTest copyReleaseApk
 ```
 
-The release APK is written to `release/USR-WP1.apk`. It is unsigned unless you configure a signing key. Never commit signing keys or their passwords to the repository.
+The release APK is written to `release/USR-WP1.apk` and signed with the machine-local Android debug key so it can be installed for testing. This signing key is not suitable for official distribution or updates to an app signed with another key. Before publishing a release, configure a private release key; never commit signing keys or their passwords to the repository.
 
 ## Safety
 

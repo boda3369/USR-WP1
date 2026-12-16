@@ -23,11 +23,17 @@ android {
 		sourceCompatibility JavaVersion.VERSION_17
 		targetCompatibility JavaVersion.VERSION_17
 	}
+
+	buildTypes {
+		release {
+			signingConfig signingConfigs.debug
+		}
+	}
 }
 
 tasks.register('copyReleaseApk', Copy) {
 	dependsOn 'assembleRelease'
-	from layout.buildDirectory.file('outputs/apk/release/app-release-unsigned.apk')
+	from layout.buildDirectory.file('outputs/apk/release/app-release.apk')
 	into layout.projectDirectory.dir('../release')
 	rename { 'USR-WP1.apk' }
 }
