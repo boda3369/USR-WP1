@@ -38,7 +38,7 @@ On macOS or Linux:
 ./gradlew testDebugUnitTest copyReleaseApk
 ```
 
-The release APK is written to `release/USR-WP1.apk` and signed with the machine-local Android debug key so it can be installed for testing. This signing key is not suitable for official distribution or updates to an app signed with another key. Before publishing a release, configure a private release key; never commit signing keys or their passwords to the repository.
+A release APK is written to `release/USR-WP1.apk`. Release builds require signing properties in `~/.gradle/usr-wp1-signing.properties` (on Windows, `%USERPROFILE%\.gradle\usr-wp1-signing.properties`) with `storeFile`, `storePassword`, `keyAlias`, and `keyPassword`. Create a private signing key with `keytool` from the JDK, keep both the keystore and properties file outside the repository, and back them up securely. Do not commit the key or its passwords. Use the same key for every update; losing it prevents updates to the installed app.
 
 ## Safety
 

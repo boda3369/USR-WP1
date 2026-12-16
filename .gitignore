@@ -7,5 +7,7 @@ local.properties
 **/obj/
 *.jks
 *.keystore
+*.p12
+usr-wp1-signing.properties
 PdfScanWindows/
 /release/
